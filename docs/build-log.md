@@ -8,8 +8,8 @@
 - Screenshot:
 
 ## Phase 1 - Repo and site on my laptop
-- Date:
-- What I did:
-- What broke and how I fixed it:
-- What I learned:
+- Date: 12/26/2026
+- What I did: Deploy Html website to EC2
+- What broke and how I fixed it: Fixed failed image display.
+- What I learned: how to deply html to Ec2
 - Screenshot:
