@@ -9,7 +9,7 @@
 
 ## Phase 1 - Repo and site on my laptop
 - Date: 12/26/2026
-- What I did: Deploy Html website to EC2 and created new branch 
+- What I did: Deploy Html website to EC2 and created new branch..
 - What broke and how I fixed it: Fixed failed image display.
 - What I learned: how to deply html to Ec2
 - Screenshot:
